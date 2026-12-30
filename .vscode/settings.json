@@ -1,0 +1,20 @@
+{
+  // 博客仓库的顺手设置
+  "[markdown]": {
+    "editor.wordWrap": "on"
+  },
+  // 不把依赖和构建产物显示在资源管理器里
+  "files.exclude": {
+    "**/node_modules": true,
+    "**/dist": true,
+    "**/.astro": true
+  },
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/dist": true,
+    "**/.astro": true
+  },
+  // 保存时不要自动格式化，避免和 Biome 的规则打架
+  "editor.formatOnSave": false,
+  "files.encoding": "utf8"
+}
