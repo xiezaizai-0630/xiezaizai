@@ -46,5 +46,26 @@
       "$0"
     ],
     "description": "新建随记用的 frontmatter"
+  },
+  "随记图片（单张）": {
+    "prefix": "img",
+    "body": [
+      "![](/assets/images/${1:图片文件夹}/${2:文件名}.png)",
+      "$0"
+    ],
+    "description": "插入一张随记图片。括号是半角，路径以 /assets 开头，不要带 public 和反斜杠"
+  },
+  "随记图片（多张）": {
+    "prefix": "imgs",
+    "body": [
+      "![](/assets/images/${1:图片文件夹}/1.png)",
+      "",
+      "![](/assets/images/${1}/2.png)",
+      "",
+      "![](/assets/images/${1}/3.png)",
+      "",
+      "$0"
+    ],
+    "description": "一次插入三张随记图片的模板"
   }
 }

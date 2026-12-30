@@ -103,6 +103,16 @@
       "presentation": { "reveal": "always", "panel": "new" }
     },
     {
+      "label": "🖼 修正随记图片路径",
+      "detail": "把随记里写错的图片路径（中文括号、反斜杠、带 public）自动改成正确写法",
+      "type": "shell",
+      "command": "pnpm",
+      "args": ["fix-img"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "new", "clear": true }
+    },
+    {
       "label": "🛠 安装依赖",
       "detail": "新机器或依赖变动后执行",
       "type": "shell",

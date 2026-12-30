@@ -19,6 +19,7 @@
     "new-post": "node scripts/new-post.js",
     "pub": "node scripts/publish.mjs",
     "pub:dry": "node scripts/publish.mjs --dry-run",
+    "fix-img": "node scripts/fix-dynamic-images.mjs",
     "format": "biome format --write ./src ./scripts",
     "lint": "biome check --write ./src ./scripts",
     "preinstall": "npx only-allow pnpm",
